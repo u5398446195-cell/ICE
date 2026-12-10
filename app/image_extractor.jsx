@@ -182,7 +182,7 @@ export default function ImageExtractor({ image, setImage, setColors }) {
             />
           </div>
         ) : (
-          <p>Glisse une image ici</p>
+          <p>Drop image here</p>
         )}
       </div>
     </div>
